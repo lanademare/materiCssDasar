@@ -1,0 +1,21 @@
+body {
+  background: #ffffff url(sakura-removebg-preview.png) top left no-repeat;
+}
+
+h2 {
+  text-align: center;
+}
+
+.container-puisi {
+  display: flex;
+  justify-content: space-evenly;
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* mengatur lebar tiap puisi agar seimbang */
+.container-puisi pre {
+  width: 20%;
+  white-space: pre-wrap;
+}

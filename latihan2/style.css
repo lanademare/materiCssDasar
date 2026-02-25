@@ -1,0 +1,25 @@
+h1{
+	font-family: arial, verdana, sans-serif;
+	font-size: 100px;
+	font-weight: normal;
+	color: gray;
+	font-variant: small-caps;
+	font-style: italic;
+}
+
+p{
+	font-family: georgia, serif;
+	line-height: 50px;
+
+}
+/*font-family=mengatur jenis font yang akan digunakan 
+font-size= mengatur ukuran font (px, %, em)
+font-weight= mengatur ketebalan font (lighter, normal, 100-900, bold, bolder)
+font-fariant= mengubah font menjadi small caps (normal, small-caps)
+font-style=mengubah font menjadi bercetak miring (normal, italic, oblique)
+line-height= mengatur spasi antar baris (normal, px, em*/
+
+/*sans-serif= font yang mtidak memiliki kaki 
+kalau serif= font yang memiliki kaki */
+
+

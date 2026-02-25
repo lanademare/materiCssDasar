@@ -1,0 +1,24 @@
+body {
+  background: #ef9e83 url(gambar1.png) top center;
+  background-repeat: no-repeat;
+}
+h1 {
+  text-align: center;
+}
+.container-puisi {
+  /* Mengubah elemen kontainer menjadi Flex Container */
+  display: flex;
+
+  /* Mengatur jarak antara kedua puisi agar menempati lebar yang tersedia */
+  justify-content: space-between;
+
+  width: 90%; /* Gunakan persentase agar responsif, atau gunakan lebar tetap yang besar */
+  max-width: 1200px; /* Lebar maksimal agar tidak terlalu lebar di monitor besar */
+  margin: 0 auto; /* Tengah-kan kontainer pada halaman */
+}
+
+/* Mengatur lebar setiap puisi agar seimbang */
+.container-puisi pre {
+  width: 20%;
+  white-space: pre-wrap;
+}
